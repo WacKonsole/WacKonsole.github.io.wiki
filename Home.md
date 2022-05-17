@@ -16,3 +16,7 @@
 `projects` Displays all the projects I've worked on
 
 `spiel` Displays the whole spiel (combining `whoami` and `projects`)
+
+`color` Usage: `color [color name or hex code here] Changes the text color to specified color
+
+`adobe` Displays my Adobe Certifications
